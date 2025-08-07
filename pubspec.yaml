@@ -36,6 +36,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   printing: ^5.14.2
   pdf: ^3.11.3
+  qz: ^1.0.0+1
 
 dev_dependencies:
   flutter_test:
